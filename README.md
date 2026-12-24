@@ -6,7 +6,7 @@ Build SVG graphics from PHP. This package lets you compose SVG elements in backe
 
 ## Requirements
 
-- PHP `^8.3`
+- PHP `^8.4`
 
 - Laravel `^12.0|^13.0`
 
@@ -22,7 +22,7 @@ The package's service provider is discovered automatically by Laravel. Its Blade
 
 ## Built on Base + Laravel Backend Components
 
-This package is an SVG-flavored adapter over [juaniquillo/laravel-backend-component](https://github.com/juaniquillo/laravel-backend-component) ([Packagist](https://packagist.org/packages/juaniquillo/laravel-backend-component)) `^0.12.0`, which in turn is built on [juaniquillo/base-backend-component](https://github.com/juaniquillo/base-backend-component). State (attributes, contents, settings, themes, paths, serialization) lives in the base package; Blade rendering lives in the Laravel package. Both are installed automatically as dependencies, no separate setup needed.
+This package is an SVG-flavored adapter over [juaniquillo/laravel-backend-component](https://github.com/juaniquillo/laravel-backend-component) ([Packagist](https://packagist.org/packages/juaniquillo/laravel-backend-component)) `^0.13.0`, which in turn is built on [juaniquillo/base-backend-component](https://github.com/juaniquillo/base-backend-component). State (attributes, contents, settings, themes, paths, serialization) lives in the base package; Blade rendering lives in the Laravel package. Both are installed automatically as dependencies, no separate setup needed.
 
 What this package adds on top:
 
